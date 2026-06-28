@@ -1,0 +1,31 @@
+# J.A.R.V.I.S Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core AI ──────────────────────────────────────────────
+groq>=0.9.0                        # Groq AI engine (LLaMA 3)
+
+# ── Voice & Wake Word ────────────────────────────────────
+SpeechRecognition>=3.10.0        # Wake word + voice input
+pyttsx3>=2.90                    # Text-to-speech output
+# PyAudio>=0.2.14                # Microphone (see note below)
+
+# ── WhatsApp ─────────────────────────────────────────────
+pywhatkit>=5.4                   # WhatsApp Web automation
+
+# ── Desktop Control ──────────────────────────────────────
+pyautogui>=0.9.54                # Screenshot & mouse/keyboard control
+psutil>=5.9.0                    # System info (CPU, RAM, disk)
+
+# ── GUI (Built-in, but listed for reference) ─────────────
+# tkinter                        # Included with Python (no install needed)
+
+# ═══════════════════════════════════════════════════════════
+# NOTES:
+#
+# PyAudio installation:
+#   Windows:  pip install pipwin && pipwin install pyaudio
+#   Linux:    sudo apt-get install portaudio19-dev && pip install pyaudio
+#   macOS:    brew install portaudio && pip install pyaudio
+#
+# All features except voice control work WITHOUT PyAudio.
+# ═══════════════════════════════════════════════════════════
